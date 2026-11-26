@@ -4,3 +4,5 @@ outputs/.work/
 *.pyc
 kaggle.json
 outputs/music/candidates/
+outputs/
+assets/
