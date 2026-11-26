@@ -1,0 +1,187 @@
+{
+ "title": "Questions Worth Asking: the Ethiopian Student Movement",
+ "language": "am",
+ "audience": "Young Ethiopians (18-30) in Ethiopia and the diaspora, and their parents' generation; Amharic and Afaan Oromo speakers; watching on phones",
+ "intent": "Viewers should feel respect and curiosity: students asked hard questions about land, poverty and equality, at real cost, and those questions are still open. The film honours without glorifying; it does not claim to settle what the movement led to.",
+ "style_block": "hand-painted gouache illustration, muted ochre, indigo and cream palette, soft warm light, visible paper grain, painterly, no text, no lettering, no logos",
+ "character_block": "anonymous young Ethiopian students in 1960s clothes (white shirts, dark trousers, simple dresses), seen from behind or in silhouette, faces never shown, not real individuals",
+ "narration": {
+  "am": {
+   "provider": "edge",
+   "voice": "am-ET-MekdesNeural",
+   "style": "",
+   "rate": "-8%"
+  },
+  "om": {
+   "provider": "mms",
+   "voice": "facebook/mms-tts-orm",
+   "style": ""
+  }
+ },
+ "music": {
+  "caption": "slow reflective underscore, soft acoustic guitar and strings with a faint krar-like plucked texture, warm, sparse, no lead melody, no vocals, instrumental",
+  "bpm": 68,
+  "key": "D minor",
+  "file": "outputs/music/score.wav",
+  "cues": [
+   {
+    "at_shot": "s01",
+    "note": "enter softly, hopeful"
+   },
+   {
+    "at_shot": "s05",
+    "note": "darken, add low strings"
+   },
+   {
+    "at_shot": "s08",
+    "note": "thin out to near silence"
+   },
+   {
+    "at_shot": "s10",
+    "note": "return of opening theme, resolve"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "duration": 7,
+   "reason": "Establish the place and era before any people appear; calm, hopeful opening.",
+   "image_prompt": "wide view of a modest 1950s university campus building in Addis Ababa at dawn, empty stone steps, eucalyptus trees, long soft shadows",
+   "motion": "push_in",
+   "motion_prompt": "Slow push-in on the building, light mist, locked horizon.",
+   "narration": {
+    "am": "ከሰባ ዓመታት በፊት፣ በአዲስ አበባ አንዲት ትንሽ ዩኒቨርሲቲ በሯን ከፈተች።",
+    "om": "Waggoota torbaatamaa ol dura, Finfinneetti yuunivarsiitiin xiqqoon balbala isaa bane."
+   },
+   "subtitle_en": "More than seventy years ago, a small university opened its doors in Addis Ababa.",
+   "seed": 1001
+  },
+  {
+   "id": "s02",
+   "duration": 7,
+   "reason": "Introduce the students as a collective: curiosity, reading, the act of asking.",
+   "image_prompt": "close view over the shoulders of several students reading books at a long wooden table by lamplight, only backs and hands visible",
+   "motion": "pan_right",
+   "motion_prompt": "Gentle pan across the table, lamp flicker.",
+   "narration": {
+    "am": "ከየአቅጣጫው የመጡ ወጣቶች ለማንበብና ለመጠየቅ ተሰበሰቡ።",
+    "om": "Dargaggoonni iddoo hundaa dhufan, dubbisuu fi gaafachuuf walitti qabaman."
+   },
+   "subtitle_en": "Young people came from every direction to read and to ask questions.",
+   "seed": 1002
+  },
+  {
+   "id": "s03",
+   "duration": 7,
+   "reason": "Connect the students to the farming families they came from; plants the land question.",
+   "image_prompt": "a farmer in silhouette ploughing a terraced highland field with two oxen at sunrise, wide landscape",
+   "motion": "pull_out",
+   "motion_prompt": "Slow pull-back revealing the whole field, drifting dust.",
+   "narration": {
+    "am": "ብዙዎቹ ከገበሬ ቤተሰብ የመጡ ነበሩ። መሬትን ማን እንደሚያርስ፣ ማን እንደሚይዘው ያውቁ ነበር።",
+    "om": "Hedduun isaanii maatii qonnaan bulaa irraa dhufanii turan. Eenyutu lafa qotu, eenyutu qabata, ni beeku turan."
+   },
+   "subtitle_en": "Many came from farming families. They knew who worked the land, and who owned it.",
+   "seed": 1003
+  },
+  {
+   "id": "s04",
+   "duration": 7,
+   "reason": "The 1965 'Land to the Tiller' march: the movement's first great public moment.",
+   "image_prompt": "a column of students marching down a wide city avenue seen from behind, raised blank cardboard placards without writing, dust and morning light",
+   "motion": "push_in",
+   "motion_prompt": "Slow push-in following the marchers.",
+   "narration": {
+    "am": "ከስልሳ ዓመታት በፊት አደባባይ ወጡ፤ ጥያቄያቸው አንድ ነበር፦ መሬት ላራሹ።",
+    "om": "Waggaa jaatamaa ol dura daandiitti ba'an; gaaffiin isaanii tokkicha: lafti kan qotuu haa ta'u."
+   },
+   "subtitle_en": "Sixty years ago they took to the streets with one demand: land to the tiller.",
+   "seed": 1004
+  },
+  {
+   "id": "s05",
+   "duration": 7,
+   "reason": "The 1966 'Is poverty a crime?' moment: shifts from land to dignity; quieter, heavier tone.",
+   "image_prompt": "silhouettes of students walking slowly toward the viewer along a dusty road at dusk, long shadows, orange sky",
+   "motion": "static",
+   "motion_prompt": "Locked-off camera, slow drifting dust.",
+   "narration": {
+    "am": "ከዚያም ከባዱን ጥያቄ ጠየቁ፦ ድህነት ወንጀል ነው ወይ?",
+    "om": "Achiis gaaffii cimaa gaafatan: Hiyyummaan yakka moo?"
+   },
+   "subtitle_en": "Then they asked a harder question: is poverty a crime?",
+   "seed": 1005
+  },
+  {
+   "id": "s06",
+   "duration": 7,
+   "reason": "Show how ideas spread: close-up craft detail, hands and ink, no faces.",
+   "image_prompt": "close-up of hands feeding paper into an old hand-cranked duplicating machine, ink-stained fingers, stacks of blank leaflets",
+   "motion": "push_in",
+   "motion_prompt": "Slow push-in on the hands.",
+   "narration": {
+    "am": "ጽፈዋል፤ አትመዋል፤ ወረቀቶቻቸው ከእጅ ወደ እጅ ተላለፉ።",
+    "om": "Barreessan, maxxansan; waraqaan isaanii harkaa gara harkaatti darbaa ture."
+   },
+   "subtitle_en": "They wrote, they printed, and their leaflets passed from hand to hand.",
+   "seed": 1006
+  },
+  {
+   "id": "s07",
+   "duration": 7,
+   "reason": "The debate over power and the equality of Ethiopia's peoples; ties the film to the Oromo audience's questions.",
+   "image_prompt": "a circle of students seated in a courtyard under a large tree, seen from behind, mid-argument, hands raised, golden afternoon light",
+   "motion": "pan_left",
+   "motion_prompt": "Slow pan around the circle.",
+   "narration": {
+    "am": "ስለ መሬት፣ ስለ ሥልጣን፣ እንዲሁም የኢትዮጵያ ሕዝቦች እኩል ይታዩ እንደሆነ ተከራከሩ።",
+    "om": "Waa'ee lafaa, waa'ee aangoo, akkasumas saboonni Itiyoophiyaa walqixa ilaalamuu isaanii ni falmatan."
+   },
+   "subtitle_en": "They argued about land, about power, and about whether all of Ethiopia's peoples were treated equally.",
+   "seed": 1007
+  },
+  {
+   "id": "s08",
+   "duration": 7,
+   "reason": "The cost: repression, shown through absence rather than violence.",
+   "image_prompt": "an empty wooden chair and a folded white shirt on a desk in a dim lecture hall, one shaft of light through a window",
+   "motion": "static",
+   "motion_prompt": "Locked-off, dust motes in the light beam.",
+   "narration": {
+    "am": "መንግሥት በእስር፣ በስደትና በዝምታ መለሰ። አንዳንዶችም ሕይወታቸውን አጡ።",
+    "om": "Mootummaan hidhaan, ari'atamuu fi callisaan deebise. Kaan immoo lubbuu isaanii dhaban."
+   },
+   "subtitle_en": "The state answered with prison, exile and silence. Some lost their lives.",
+   "seed": 1008
+  },
+  {
+   "id": "s09",
+   "duration": 7,
+   "reason": "The famine of 1972-73 widens the stakes beyond the campus.",
+   "image_prompt": "a dry cracked highland field under a pale sky, a lone acacia tree, a thin line of villagers in silhouette far away",
+   "motion": "pull_out",
+   "motion_prompt": "Slow pull-back, heat haze.",
+   "narration": {
+    "am": "ረሃብ ወሎን ሲያጠቃ፣ ጥያቄዎቻቸው ከእንግዲህ የተማሪዎች ብቻ አልነበሩም።",
+    "om": "Beelli Walloo yeroo rukutu, gaaffiin isaanii ijoollee yuunivarsiitii qofa hin turre."
+   },
+   "subtitle_en": "When famine struck Wollo, their questions were no longer only the students' own.",
+   "seed": 1009
+  },
+  {
+   "id": "s10",
+   "duration": 7,
+   "reason": "Closing image: the campus gate at sunrise, open; leaves the question to the viewer.",
+   "image_prompt": "the open stone gate of the university at sunrise, long shadows of students walking out into the road, warm light",
+   "motion": "push_in",
+   "motion_prompt": "Slow push-in toward the open gate.",
+   "narration": {
+    "am": "ከአንድ ዓመት በኋላ የድሮው ሥርዓት ወደቀ። ጥያቄዎቻቸው ግን አሁንም ይጠብቁናል።",
+    "om": "Waggaa tokko booda, sirni durii kufe. Gaaffiin isaanii garuu amma illee nu eeggata."
+   },
+   "subtitle_en": "A year later, the old order fell. Their questions still wait for us.",
+   "seed": 1010
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+.env
+__pycache__/
+outputs/.work/
+*.pyc
+kaggle.json
+outputs/music/candidates/
