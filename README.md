@@ -25,7 +25,7 @@ Options: `DRAFT=1` renders at half resolution; `FORCE=1` ignores the cache.
 Every model call appends a line to `runs.jsonl` (model, params, seed, latency, cost).
 
 ## Cost
-All free tiers, 0 USD spent. Measured latency and list-price equivalents are in COSTS.md.
+Reported out-of-pocket spend: 0 USD. See [COSTS.md](COSTS.md) for usage, access basis, and accounting notes.
 
 ## Heavy stages on Kaggle
 Wan 2.2 and ACE-Step run in Kaggle notebooks (free GPU). Download results into `outputs/wan/<shot_id>.mp4` and `outputs/music/score.wav`, then re-run `make film`.
